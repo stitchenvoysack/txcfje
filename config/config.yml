@@ -1,0 +1,59 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+---
+default: &common_settings
+  rate_limit: 65
+  rate_limit_period: 60 # in seconds
+  cleanup_schedule: "10m"
+  base_url: "/"
+  default_locale: "en"
+  max_msg_length: 20000
+  session_secret:
+  memcache_url: ""
+  permitted_origins: ""
+  random_secret_default_length: 16
+  random_secret_min_length: 5
+  random_secret_max_length: 1024
+  random_secret_symbols: true
+  random_secret_numbers: true
+  random_secret_capitals: true
+  random_secret_lowers: true
+  display_version: false # set to true to display version in footer
+  custom:
+    stylesheet: true # set to true to use custom stylesheet in public/stylesheets/custom.css
+    html_title: false # possible values: false, replace, append
+    html_title_string: Share secrets encrypted
+    meta_description: false # possible values: false, replace, append
+    meta_description_string: Share secrets encrypted
+    meta_description_keywords: Share, Secrets, Encrypted
+    footer: false # possible values: false, replace, append
+    footer_string: '<p>your-custom-footer-here <a href="https://example.com">Example</a></p>'
+
+production:
+  <<: *common_settings
+  # base_url: "https://example.com" # set to your production URL
+  cleanup_schedule: "10m"
+  display_version: false # don't display version in production for security
+  custom:
+    stylesheet: true
+    html_title: false # possible values: false, replace, append
+    html_title_string: custom-title
+    meta_description: false # possible values: false, replace, append
+    meta_description_string: custom-meta-description
+    meta_description_keywords: custom, meta, description
+    footer: false
+    footer_string: custom-footer
+
+development:
+  <<: *common_settings
+
+test:
+  <<: *common_settings
+  custom:
+    stylesheet: true
+    html_title: false
+    html_title_string: test-title
+    meta_description: false
+    meta_description_string: test-meta-description
+    meta_description_keywords: test, meta, description
+    footer: false
+    footer_string: test-footer

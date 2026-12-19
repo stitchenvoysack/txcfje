@@ -1,0 +1,66 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+---
+en:
+  activerecord:
+    attributes:
+      bin:
+        payload:
+          one: Message
+          other: Messages
+    errors:
+      models:
+        bin:
+          attributes:
+            payload:
+              too_long: is too long
+  add_random: Generate secret
+  additional_password: Set additional password
+  additional_password_info: The sender has set an additional password that allows to access the secret.
+  copied_clipboard: 'Copied: '
+  copy_clipboard: Copy to clipboard
+  create: Create Secret
+  create_another: Create another secret
+  day: day
+  days: days
+  decrypted_header: Your decrypted message
+  decryption_error: Decryption error. Is the password correct?
+  delete_label: Delete after
+  deleted_info: This message was deleted from the server and can't be shown twice
+  description: Encrypt your message, store it encrypted and share a link
+  enter_additional_password: Please enter additional password
+  error_msg: This entry was not found. Maybe the retention time has already expired
+  hour: hour
+  hours: hours
+  landing_help:
+    cards:
+      additional_password:
+        body: Add a password if you want a second layer of protection.
+        title: Add a password
+      one_time_secret:
+        body: The secret gets destroyed after the first successful reveal.
+        title: One-time only
+      share_link:
+        body: Copy the generated link and send it to the recipient.
+        title: Share the link
+      what_happens:
+        body: Write a message, encrypt it in your browser, and create a secret link.
+        title: Share encrypted
+    title: How it works
+  minutes: minutes
+  open_source: is free open source software
+  pastelimit_exceeded: Pasting this content exceeds the maximum allowed characters
+  payload_placeholder: Encrypt me in your browser!
+  random_length: Secret length
+  random_quality: Quality
+  random_secret: Generate Random
+  random_settings: Customize
+  reveal_info: Click this button to reveal the secret
+  reveal_label: Reveal
+  secret_destroy: Keep in mind that this secret is automatically destroyed after it is revealed for the first time
+  share_link: Share the following link
+  show_header: Someone shares a secret with you
+  unlock_label: Unlock
+  use_capital: Capital
+  use_lower: Lower Case
+  use_numbers: Numbers
+  use_symbols: Symbols

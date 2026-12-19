@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1,shrink-to-fit=no,maximum-scale=1.0,user-scalable=no">
+    <meta name="description" content="<%= html_meta_description(custom: AppConfig.custom.dig(:meta_description), content: AppConfig.custom.dig(:meta_description_string)) %> ">
+    <meta name="keywords" content="<%= html_meta_keywords(custom: AppConfig.custom.dig(:meta_keywords), content: AppConfig.custom.dig(:meta_keywords_string)) %> ">
+    <meta name="author" content="aha-oida">
+    <meta name="authenticity_token" content="<%= @authenticity_token %>">
+
+    <title><%= html_title(custom:AppConfig.custom['html_title'], content: AppConfig.custom['html_title_string']) %></title>
+    <link rel="stylesheet" type="text/css" href="<%= stylesheet_path 'application' %>" />
+    <% if AppConfig.custom['stylesheet'] %>
+      <link rel="stylesheet" type="text/css" href="<%= stylesheet_path 'custom' %>" />
+    <% end %>
+
+    <%#= csp_meta_tag %>
+
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+</head>
+<body>
+  <div
+    id="error-messages"
+    data-decryption-error="<%= t :decryption_error %>"
+    data-paste-limit-exceeded="<%= t :pastelimit_exceeded %>"
+  ></div>
+  <div id="main" class="flex-container col-6">
+    <div id="logo"></div>
+    <div id="titlebar">
+      <h1>
+        <a href="<%= AppConfig.base_url %>">
+          <img id="logo" alt="aha-secret logo" src="<%= image_path 'aha_logo.svg' %>" />
+        </a>
+      </h1>
+      <p><%= t :description %></p>
+    </div>
+    <!-- Content -->
+    <div id="alertbox">
+      <span id="alert" class="error-msg"></span>
+    </div>
+
+    <div id="content" class="flex-container">
+      <%= yield %>
+    </div>
+    <script src="<%= javascript_path 'application' %>"></script>
+    <footer id="footer">
+      <%= footer_content(custom:AppConfig.custom['footer'], content: AppConfig.custom['footer_string']) %>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,66 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+---
+de:
+  activerecord:
+    attributes:
+      bin:
+        payload:
+          one: Nachricht
+          other: Nachrichten
+    errors:
+      models:
+        bin:
+          attributes:
+            payload:
+              too_long: ist zu lange
+  add_random: Generiere zufällige Nachricht
+  additional_password: Zusätzliches Passwort festlegen
+  additional_password_info: Der Absender hat ein zusätzliches Passwort festgelegt, das den Zugriff auf das Geheimnis ermöglicht.
+  copied_clipboard: 'Kopiert: '
+  copy_clipboard: Kopiere in die Zwischenablage
+  create: Erstelle Nachricht
+  create_another: Erstelle ein weiteres Geheimnis
+  day: Tag
+  days: Tagen
+  decrypted_header: Deine entschlüsselte Nachricht
+  decryption_error: Fehler bei der Entschlüsselung. Ist das Passwort korrekt?
+  delete_label: Löschen nach
+  deleted_info: Diese Nachricht wurde vom Server gelöscht und kann nicht zweimal angezeigt werden
+  description: Verschlüssle deine Nachricht, speichere sie verschlüsselt und teile einen Link
+  enter_additional_password: Bitte zusätzliches Passwort eingeben
+  error_msg: Dieser Eintrag wurde nicht gefunden. Möglicherweise ist die Aufbewahrungszeit bereits abgelaufen
+  hour: Stunde
+  hours: Stunden
+  landing_help:
+    cards:
+      additional_password:
+        body: Setze bei Bedarf ein Passwort als zusätzliche Absicherung.
+        title: Passwort hinzufügen
+      one_time_secret:
+        body: Das Geheimnis wird nach dem ersten erfolgreichen Aufruf zerstört.
+        title: Nur einmal sichtbar
+      share_link:
+        body: Kopiere den erzeugten Link und sende ihn an den Empfänger.
+        title: Link teilen
+      what_happens:
+        body: Schreibe eine Nachricht, verschlüssle sie im Browser und erzeuge einen geheimen Link.
+        title: Verschlüsselt teilen
+    title: So funktioniert es
+  minutes: Minuten
+  open_source: ist freie Software mit offenem Quellcode
+  pastelimit_exceeded: Das Einfügen dieses Inhalts überschreitet die maximal zulässige Zeichenanzahl
+  payload_placeholder: Text hier eingeben, wird im Webbrowser verschlüsselt!
+  random_length: Geheimnis Länge
+  random_quality: Qualität
+  random_secret: Zufällig generieren
+  random_settings: Anpassen
+  reveal_info: Klicke diesen Button, um das Geheimnis zu lüften
+  reveal_label: Anzeigen
+  secret_destroy: Beachte, dass dieses Geheimnis automatisch zerstört wird, nachdem es zum ersten Mal angezeigt wurde
+  share_link: Teile den folgenden Link
+  show_header: Jemand teilt eine verschlüsselte Nachricht mit Dir
+  unlock_label: Entsperren
+  use_capital: Großbuchstaben
+  use_lower: Kleinbuchstaben
+  use_numbers: Nummern
+  use_symbols: Symbole
